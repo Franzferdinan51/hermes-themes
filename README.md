@@ -9,6 +9,7 @@ Custom skins for [Hermes](https://hermes-agent.nousresearch.com/docs/) — one Y
 | [`matrix`](skins/matrix.yaml) | Neon green glyph rain on black glass — CRT scanlines, green glow, "Wake up, Neo…" | `#00ff6e` | `#010703` |
 | [`pond`](skins/pond.yaml) | Duck pond — teal water, lily pads, tiny floating ducks, duck-yellow accents | `#ffd447` | `#06201f` |
 | [`cannabis`](skins/cannabis.yaml) | Forest night — realistic fan leaves, floating joints / blunts / bong, drifting smoke, purple-kush haze | `#a3e635` | `#07120c` |
+| [`cannabis-static`](skins/cannabis-static.yaml) | Same cannabis theme with all motion removed — frozen leaves, joints, blunts, bong and smoke texture | `#a3e635` | `#07120c` |
 
 Each theme sets:
 
@@ -18,6 +19,7 @@ Each theme sets:
   - `matrix`: animated falling glyph rain + CRT scanlines/vignette.
   - `pond`: drifting ripple/lily-pad/duck tile + surface sunlight gradient.
   - `cannabis`: drifting tile of serrated cannabis fan leaves, joints, blunts and a bong + blurred curling smoke layer + purple/lime haze.
+  - `cannabis-static`: identical cannabis look with every animation removed (no drifting leaves or smoke motion).
 
 All effects stay faint (≤ ~15% opacity) and pause when the renderer animations are paused or `prefers-reduced-motion` is set, so chat text stays crisp.
 
@@ -28,7 +30,7 @@ Copy a skin into your Hermes home (`~/.hermes`, or `$HERMES_HOME` for a profile)
 ```bash
 mkdir -p ~/.hermes/skins
 cp skins/*.yaml ~/.hermes/skins/
-hermes config set display.skin matrix     # or: pond, cannabis
+hermes config set display.skin matrix     # or: pond, cannabis, cannabis-static
 ```
 
 The gateway's skin watcher repaints every surface live within a second — no restart needed. Confirm with:
