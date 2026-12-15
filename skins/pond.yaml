@@ -1,0 +1,149 @@
+name: pond
+description: "Duck pond — teal water, lily pads and duck-yellow accents"
+
+colors:
+  background: "#06201f"
+  banner_border: "#14524f"
+  banner_title: "#bfe9d9"
+  banner_accent: "#ffd447"
+  banner_dim: "#86b8a6"
+  banner_text: "#eef6e9"
+  ui_accent: "#ffd447"
+  ui_text: "#eef6e9"
+  ui_label: "#a9dccb"
+  ui_border: "#14413f"
+  ui_tool: "#8ee6c8"
+  ui_thinking: "#8ec4b2"
+  ui_ok: "#7ed957"
+  ui_error: "#ff7b7b"
+  ui_warn: "#ffc857"
+  prompt: "#eef6e9"
+  input_rule: "#ffd447"
+  response_border: "#2f8f85"
+  status_bar_bg: "#041716"
+  status_bar_text: "#dff3e6"
+  status_bar_strong: "#ffd447"
+  status_bar_dim: "#5f9a8a"
+  status_bar_good: "#7ed957"
+  status_bar_warn: "#ffc857"
+  status_bar_bad: "#ffa94d"
+  status_bar_critical: "#ff6b6b"
+  session_label: "#ffd447"
+  session_border: "#1a4d48"
+  completion_menu_bg: "#041716"
+  completion_menu_current_bg: "#0d3b36"
+  completion_menu_meta_bg: "#062220"
+  completion_menu_meta_current_bg: "#11463f"
+  selection_bg: "#0f4a42"
+  shell_dollar: "#ffd447"
+  voice_status_bg: "#041716"
+  diff_added: "#7ed957"
+  diff_removed: "#ff7b7b"
+  syntax_string: "#b8e986"
+  syntax_number: "#ffd447"
+  syntax_keyword: "#8ee6c8"
+  syntax_comment: "#6fa899"
+
+spinner:
+  waiting_faces: ["(🦆)", "(≈)", "(·)", "(°)", "(🌿)"]
+  thinking_verbs:
+    - "paddling in circles"
+    - "dabbling for answers"
+    - "skimming the pond"
+    - "rippling the water"
+    - "counting ducklings"
+    - "webbed-footing it"
+    - "floating an idea"
+    - "preening the details"
+  wings:
+    - ["≈", "≈"]
+    - ["≋", "≋"]
+    - ["🦆", "🦆"]
+    - ["·", "·"]
+
+branding:
+  agent_name: Pond Agent
+  welcome: "Welcome to the pond 🦆 — glide in a message or /help for commands."
+  goodbye: "Waddle safe! 🦆"
+  response_label: " 🦆 Pond "
+  prompt_symbol: "🦆"
+  help_header: "(🦆) Available Commands"
+
+tool_prefix: "≈"
+tool_emojis:
+  terminal: "⌨"
+  web_search: "🌐"
+  read_file: "📄"
+
+customCSS: |
+  /* ═══ POND — Hermes Desktop skin ═══ */
+  :root.dark {
+    --portal-skin-window: #041716;
+    --portal-surface-canvas: #041716;
+    --dt-radius-scalar: 0.6;
+
+    /* Pull Portal chrome accents into duck-yellow */
+    --portal-raw-accent: #ffd447;
+    --portal-raw-accent-on: #14210b;
+    --portal-raw-accent-ink-dark: #ffd447;
+    --portal-raw-accent-ink-light: #ffd447;
+    --portal-surface-brand: #ffd447;
+    --portal-text-on-brand: #14210b;
+    --portal-text-brand: #ffd447;
+    --portal-surface-brand-selected: rgba(255, 212, 71, 0.18);
+    --portal-surface-brand-card: rgba(255, 212, 71, 0.10);
+    --msg-chip-brand-fill: rgba(255, 212, 71, 0.16);
+    --msg-chip-brand-ink: #ffe17a;
+  }
+
+  /* Slow-drifting pond ripples, lily pads and little floating ducks */
+  :root.dark body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 2147482999;
+    pointer-events: none;
+    opacity: 0.14;
+    background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='380' height='220' viewBox='0 0 380 220'><polyline points='0,19.1 10,20.3 20,21.8 30,23.4 40,25.0 50,26.4 60,27.4 70,27.9 80,27.9 90,27.4 100,26.4 110,25.0 120,23.4 130,21.7 140,20.2 150,19.0 160,18.3 170,18.0 180,18.3 190,19.1 200,20.3 210,21.8 220,23.4 230,25.0 240,26.4 250,27.4 260,27.9 270,27.9 280,27.4 290,26.4 300,25.0 310,23.4 320,21.7 330,20.2 340,19.0 350,18.3 360,18.0 370,18.3 380,19.1' fill='none' stroke='%238fe6c9' stroke-opacity='0.34' stroke-width='1.4'/><polyline points='0,49.0 10,50.2 20,51.8 30,53.4 40,55.0 50,56.4 60,57.4 70,57.9 80,57.9 90,57.4 100,56.4 110,55.0 120,53.4 130,51.8 140,50.3 150,49.1 160,48.3 170,48.0 180,48.3 190,49.0 200,50.2 210,51.8 220,53.4 230,55.0 240,56.4 250,57.4 260,57.9 270,57.9 280,57.4 290,56.4 300,55.0 310,53.4 320,51.8 330,50.3 340,49.1 350,48.3 360,48.0 370,48.3 380,49.0' fill='none' stroke='%238fe6c9' stroke-opacity='0.26' stroke-width='1.4'/><polyline points='0,78.8 10,77.1 20,75.6 30,74.3 40,73.4 50,73.0 60,73.2 70,73.8 80,75.0 90,76.4 100,78.1 110,79.7 120,81.1 130,82.2 140,82.9 150,83.0 160,82.6 170,81.6 180,80.3 190,78.8 200,77.1 210,75.6 220,74.3 230,73.4 240,73.0 250,73.2 260,73.8 270,75.0 280,76.4 290,78.1 300,79.7 310,81.1 320,82.2 330,82.9 340,83.0 350,82.6 360,81.6 370,80.3 380,78.8' fill='none' stroke='%238fe6c9' stroke-opacity='0.3' stroke-width='1.4'/><polyline points='0,109.0 10,108.0 20,107.0 30,106.2 40,105.5 50,105.1 60,105.0 70,105.2 80,105.8 90,106.6 100,107.5 110,108.5 120,109.4 130,110.2 140,110.7 150,111.0 160,110.9 170,110.5 180,109.9 190,109.0 200,108.0 210,107.0 220,106.2 230,105.5 240,105.1 250,105.0 260,105.2 270,105.8 280,106.6 290,107.5 300,108.5 310,109.4 320,110.2 330,110.7 340,111.0 350,110.9 360,110.5 370,109.9 380,109.0' fill='none' stroke='%238fe6c9' stroke-opacity='0.26' stroke-width='1.4'/><polyline points='0,132.3 10,133.2 20,134.4 30,136.0 40,137.6 50,139.2 60,140.5 70,141.5 80,142.0 90,141.9 100,141.3 110,140.2 120,138.8 130,137.2 140,135.6 150,134.1 160,132.9 170,132.2 180,132.0 190,132.3 200,133.2 210,134.4 220,136.0 230,137.6 240,139.2 250,140.5 260,141.5 270,142.0 280,141.9 290,141.3 300,140.2 310,138.8 320,137.2 330,135.6 340,134.1 350,132.9 360,132.2 370,132.0 380,132.3' fill='none' stroke='%238fe6c9' stroke-opacity='0.3' stroke-width='1.4'/><polyline points='0,165.4 10,167.1 20,168.6 30,169.8 40,170.7 50,171.0 60,170.8 70,170.0 80,168.9 90,167.4 100,165.7 110,164.1 120,162.7 130,161.7 140,161.1 150,161.0 160,161.5 170,162.5 180,163.8 190,165.4 200,167.1 210,168.6 220,169.8 230,170.7 240,171.0 250,170.8 260,170.0 270,168.9 280,167.4 290,165.7 300,164.1 310,162.7 320,161.7 330,161.1 340,161.0 350,161.5 360,162.5 370,163.8 380,165.4' fill='none' stroke='%238fe6c9' stroke-opacity='0.34' stroke-width='1.4'/><polyline points='0,198.5 10,200.1 20,201.4 30,202.4 40,202.9 50,202.9 60,202.4 70,201.3 80,200.0 90,198.4 100,196.7 110,195.2 120,194.0 130,193.3 140,193.0 150,193.3 160,194.1 170,195.3 180,196.8 190,198.5 200,200.1 210,201.4 220,202.4 230,202.9 240,202.9 250,202.4 260,201.3 270,200.0 280,198.4 290,196.7 300,195.2 310,194.0 320,193.3 330,193.0 340,193.3 350,194.1 360,195.3 370,196.8 380,198.5' fill='none' stroke='%238fe6c9' stroke-opacity='0.3' stroke-width='1.4'/><path d='M60.0,150.0 L80.1,158.9 A22,22 0 1 1 72.3,168.2 Z' fill='%234fbf8b' fill-opacity='0.46' stroke='%237fe3c4' stroke-opacity='0.45' stroke-width='1'/><path d='M300.0,70.0 L312.5,57.0 A18,18 0 1 1 317.5,65.7 Z' fill='%234fbf8b' fill-opacity='0.46' stroke='%237fe3c4' stroke-opacity='0.45' stroke-width='1'/><path d='M210.0,190.0 L211.5,203.9 A14,14 0 1 1 203.9,202.6 Z' fill='%234fbf8b' fill-opacity='0.46' stroke='%237fe3c4' stroke-opacity='0.45' stroke-width='1'/><path d='M140.0,55.0 L140.8,44.0 A11,11 0 1 1 146.5,46.1 Z' fill='%234fbf8b' fill-opacity='0.46' stroke='%237fe3c4' stroke-opacity='0.45' stroke-width='1'/><g transform='translate(170,118) scale(1.15)'><ellipse cx='0' cy='0' rx='13' ry='7.5' fill='%23ffd447' fill-opacity='0.62'/><circle cx='10' cy='-6' r='4.6' fill='%23ffd447' fill-opacity='0.68'/><path d='M14,-6 L20,-4.5 L14,-3 Z' fill='%23ff9f43' fill-opacity='0.72'/></g><g transform='translate(330,165) scale(0.8)'><ellipse cx='0' cy='0' rx='13' ry='7.5' fill='%23ffd447' fill-opacity='0.62'/><circle cx='10' cy='-6' r='4.6' fill='%23ffd447' fill-opacity='0.68'/><path d='M14,-6 L20,-4.5 L14,-3 Z' fill='%23ff9f43' fill-opacity='0.72'/></g></svg>");
+    background-size: 380px 220px;
+    background-repeat: repeat;
+    mix-blend-mode: screen;
+    animation: pond-drift 36s linear infinite;
+    will-change: background-position;
+  }
+  :root[data-renderer-animations-paused] body::before { animation-play-state: paused; }
+  @media (prefers-reduced-motion: reduce) {
+    :root.dark body::before { animation: none; opacity: 0.06; }
+  }
+
+  /* Sunlight from the surface above, dark still water below */
+  :root.dark body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 2147482998;
+    pointer-events: none;
+    opacity: 0.6;
+    background:
+      radial-gradient(ellipse at 50% -10%, rgba(140, 230, 200, 0.14), transparent 55%),
+      linear-gradient(to bottom, transparent 60%, rgba(0, 12, 12, 0.38) 100%);
+  }
+
+  @keyframes pond-drift {
+    from { background-position: 0 0; }
+    to { background-position: 380px 220px; }
+  }
+
+  /* Soft pond interactions */
+  :root.dark ::selection { background: rgba(255, 212, 71, 0.35); color: #14210b; }
+  :root.dark [data-slot='composer-surface'] {
+    box-shadow: 0 0 0 1px rgba(255, 212, 71, 0.24), 0 0 28px -8px rgba(255, 212, 71, 0.30);
+  }
+  :root.dark [data-slot='code-card'] {
+    border-color: rgba(127, 227, 196, 0.24) !important;
+    box-shadow: 0 0 22px -10px rgba(127, 227, 196, 0.40);
+  }
+  :root.dark [data-slot='aui_assistant-message-root'] a {
+    color: #8ee6c8;
+    text-shadow: 0 0 12px rgba(127, 227, 196, 0.30);
+  }
